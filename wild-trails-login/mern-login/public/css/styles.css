@@ -1,0 +1,1021 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+.header {
+    background-color: #3b4d3b; /* Dark green to match the wildlife theme */
+    padding: 20px 0;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    max-width: 150px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #a8d080; /* Light green for hover effect */
+}
+
+.cta .btn-book-now {
+    text-decoration: none;
+    background-color: #a8d080; /* Light green for the button */
+    color: #3b4d3b; /* Dark green for contrast */
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.cta .btn-book-now:hover {
+    background-color: #88b06a; /* Darker green on hover */
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* Hero Section Styles */
+.hero {
+    background-image: url('wildlife-bg.jpg'); /* Replace with your high-quality wildlife image */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay for text readability */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn-primary {
+    text-decoration: none;
+    background-color: #a8d080; /* Light green for primary button */
+    color: #3b4d3b; /* Dark green for text */
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #88b06a;
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    text-decoration: none;
+    background-color: transparent;
+    color: #fff;
+    padding: 15px 30px;
+    border: 2px solid #fff;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Introduction Section Styles */
+.introduction {
+    padding: 50px 0;
+    background-color: #f7f4ed; /* Light earthy background color */
+}
+
+.intro-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.intro-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.intro-text {
+    max-width: 600px;
+}
+
+.intro-text h2 {
+    color: #3b4d3b; /* Dark green for titles */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.intro-text p {
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .intro-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .intro-text h2 {
+        font-size: 2rem;
+    }
+
+    .intro-text p {
+        font-size: 1rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Featured Parks Section Styles */
+.featured-parks {
+    padding: 60px 0;
+    background-color: #f1f3ef; /* Soft, neutral background color */
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    color: #3b4d3b; /* Dark green color for headings */
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #333;
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.parks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.park-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.park-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.park-card h3 {
+    color: #3b4d3b;
+    font-size: 1.8rem;
+    padding: 20px;
+}
+
+.park-card p {
+    color: #555;
+    font-size: 1rem;
+    padding: 0 20px 20px;
+}
+
+.btn-details {
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    background-color: #a8d080; /* Light green color for buttons */
+    color: #3b4d3b; /* Dark green color for contrast */
+    padding: 10px 0;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-details:hover {
+    background-color: #88b06a; /* Darker green on hover */
+}
+
+.park-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .section-title p {
+        font-size: 1rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Booking Section Styles */
+.booking-section {
+    padding: 60px 20px;
+    background-color: #f7f4ed; /* Light earthy background color */
+    text-align: center;
+}
+
+.booking-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.booking-container h2 {
+    color: #3b4d3b; /* Dark green color for headings */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.booking-container p {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.booking-form label {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #3b4d3b;
+    text-align: left;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+    border-color: #a8d080; /* Highlight color for inputs */
+}
+
+.btn-submit {
+    padding: 15px;
+    background-color: #a8d080; /* Light green color for the button */
+    color: #3b4d3b;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #88b06a; /* Darker green on hover */
+    transform: scale(1.05);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .booking-container h2 {
+        font-size: 2rem;
+    }
+
+    .booking-container p {
+        font-size: 1rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Testimonials Section Styles */
+.testimonials {
+    padding: 60px 20px;
+    background-color: #e8efe4; /* Light green background color for nature theme */
+}
+
+.testimonials-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.testimonials-container h2 {
+    color: #3b4d3b; /* Dark green for heading */
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.testimonial-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.testimonial-card p {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.testimonial-card h4 {
+    font-size: 1.2rem;
+    color: #3b4d3b;
+    font-weight: bold;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .testimonials-container h2 {
+        font-size: 2rem;
+    }
+
+    .testimonial-card p {
+        font-size: 1rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Conservation Efforts Section Styles */
+.conservation-efforts {
+    padding: 60px 20px;
+    background-color: #f0f6ea; /* Light nature-inspired background color */
+    text-align: center;
+}
+
+.conservation-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.conservation-container h2 {
+    color: #3b4d3b; /* Dark green for heading */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.conservation-container p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.conservation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.conservation-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.conservation-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.conservation-card h3 {
+    font-size: 1.5rem;
+    color: #3b4d3b;
+    margin: 15px 0;
+}
+
+.conservation-card p {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.conservation-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .conservation-container h2 {
+        font-size: 2rem;
+    }
+
+    .conservation-container p {
+        font-size: 1rem;
+    }
+
+    .conservation-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .conservation-card p {
+        font-size: 0.9rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Blog/Articles Section Styles */
+.blog-section {
+    padding: 60px 20px;
+    background-color: #f7f4ed; /* Light earthy background color for nature theme */
+    text-align: center;
+}
+
+.blog-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.blog-container h2 {
+    color: #3b4d3b; /* Dark green for heading */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.blog-container p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.blog-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.blog-card h3 {
+    font-size: 1.5rem;
+    color: #3b4d3b;
+    margin: 15px 0;
+}
+
+.blog-card p {
+    font-size: 1rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+.btn-read-more {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background-color: #a8d080; /* Light green color for buttons */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-read-more:hover {
+    background-color: #88b06a; /* Darker green on hover */
+}
+
+.blog-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .blog-container h2 {
+        font-size: 2rem;
+    }
+
+    .blog-container p {
+        font-size: 1rem;
+    }
+
+    .blog-card h3 {
+        font-size: 1.3rem;
+    }
+
+    .blog-card p {
+        font-size: 0.9rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Gallery Section Styles */
+.gallery-section {
+    padding: 60px 20px;
+    background-color: #e9f2e3; /* Light greenish background color to match the wildlife theme */
+    text-align: center;
+}
+
+.gallery-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-container h2 {
+    color: #3b4d3b; /* Dark green for the heading */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.gallery-container p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1);
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .gallery-container h2 {
+        font-size: 2rem;
+    }
+
+    .gallery-container p {
+        font-size: 1rem;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Contact/Support Section Styles */
+.contact-section {
+    padding: 60px 20px;
+    background-color: #f3f7f0; /* Light greenish background for a natural look */
+    text-align: center;
+}
+
+.contact-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-container h2 {
+    color: #3b4d3b; /* Dark green for heading */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.contact-container p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.contact-form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    text-align: left;
+}
+
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+    max-width: 600px;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border: 1px solid #a8d080; /* Light green on focus */
+}
+
+.btn-submit {
+    padding: 10px 20px;
+    background-color: #a8d080; /* Light green button */
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #88b06a; /* Darker green on hover */
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 280px;
+    max-width: 400px;
+}
+
+.contact-info h3 {
+    color: #3b4d3b;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .contact-container h2 {
+        font-size: 2rem;
+    }
+
+    .contact-container p {
+        font-size: 1rem;
+    }
+
+    .contact-form-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial, sans-serif';
+}
+
+/* Footer Section Styles */
+.footer {
+    background-color: #3b4d3b; /* Dark green background for nature theme */
+    color: #ffffff; /* White text for readability */
+    padding: 40px 20px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-about h3,
+.footer-links h3,
+.footer-social h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    color: #a8d080; /* Light green color for headings */
+}
+
+.footer-about p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #d9e8d1; /* Lighter shade for description text */
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #a8d080; /* Light green color on hover */
+}
+
+.footer-social .social-icons a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.footer-social .social-icons img {
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s;
+}
+
+.footer-social .social-icons a:hover img {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #a8d080; /* Light green border to separate bottom */
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    font-size: 1rem;
+    color: #d9e8d1;
+}
+
+/* Media Query for Smaller Screens */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-about h3,
+    .footer-links h3,
+    .footer-social h3 {
+        font-size: 1.3rem;
+    }
+
+    .footer-bottom p {
+        font-size: 0.9rem;
+    }
+}

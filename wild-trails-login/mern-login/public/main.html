@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/styles.css">
+    <title>Wild Trails India</title>
+    <link rel="icon" href="favicon1.png" type="image/png"> 
+    <script>
+        async function handleSubmit(event) {
+          event.preventDefault();
+          const formData = new FormData(event.target);
+      
+          const data = {
+            name: formData.get('name'),
+            email: formData.get('email'),
+            park: formData.get('park'), // Corrected field
+            date: formData.get('date'),
+            groupSize: formData.get('group-size') // Corrected field
+          };
+      
+          try {
+            const response = await fetch('http://localhost:5000/api/bookings', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify(data)
+            });
+      
+            if (response.ok) {
+              alert('Booking successful!');
+              event.target.reset(); // Clear the form
+            } else {
+              alert('Failed to book safari. Please try again.');
+            }
+          } catch (error) {
+            console.error('Error:', error);
+            alert('An error occurred. Please try again.');
+          }
+        }
+      </script>      
+    <script>
+        async function handleContactSubmit(event) {
+          event.preventDefault();
+          const formData = new FormData(event.target);
+          const data = {
+            name: formData.get('name'),
+            email: formData.get('email'),
+            message: formData.get('message')
+          };
+      
+          try {
+            const response = await fetch('http://localhost:5000/api/contact', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(data)
+            });
+      
+            if (response.ok) {
+              alert('Message sent successfully!');
+              event.target.reset(); // Clear the form
+            } else {
+              alert('Failed to send message. Please try again.');
+            }
+          } catch (error) {
+            console.error('Error:', error);
+            alert('An error occurred. Please try again.');
+          }
+        }
+      </script>
+      
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#"><img src="Wildlife logo for Wild Trails India.png" alt="Wild Trails India Logo"></a>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#parks">National Parks</a></li>
+                    <li><a href="#booking">Safari Booking</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#conservation">Conservation Efforts</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="cta">
+                <a href="#booking" class="btn-book-now">Book Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore the Wilderness of India with Wild Trails</h1>
+            <p>Your Gateway to the Best National Parks and Tiger Reserves</p>
+            <div class="cta-buttons">
+                <a href="#booking" class="btn-primary">Book Your Safari Now</a>
+                <a href="#parks" class="btn-secondary">Explore Parks</a>
+            </div>
+        </div>
+    </section>
+    <section class="introduction" id="about"></section>
+        <div class="intro-container">
+            <div class="intro-image">
+                <img src="tigergrass.jpg" alt="Beautiful wildlife scenery">
+            </div>
+            <div class="intro-text">
+                <h2>Discover the Untamed Beauty of India</h2>
+                <p>At Wild Trails India, we believe in bringing you closer to nature in its purest form. We are passionate about helping you experience the breathtaking landscapes and the majestic wildlife that India has to offer. From the roar of the Bengal tiger to the call of exotic birds, our curated safaris and guided tours give you an unparalleled adventure through India's national parks and tiger reserves.</p>
+                <p>Join us on an unforgettable journey where the wild meets your adventurous spirit!</p>
+            </div>
+        </div>
+    </section>
+    <section class="featured-parks" id="parks"></section>
+        <div class="section-title">
+            <h2>Explore Our Featured National Parks & Reserves</h2>
+            <p>Discover the best wildlife experiences across India's breathtaking parks and reserves.</p>
+        </div>
+        <div class="parks-grid">
+            <div class="park-card">
+                <img src="ranthambore.jpg" alt="Ranthambore National Park">
+                <h3>Ranthambore National Park</h3>
+                <p>Home to the majestic Bengal tigers and rich biodiversity. Enjoy a thrilling safari experience.</p>
+                <a href="ranthambore.html" class="btn-details">Learn More</a>
+            </div>
+            <div class="park-card">
+                <img src="jim-corbett.jpg" alt="Jim Corbett National Park">
+                <h3>Jim Corbett National Park</h3>
+                <p>India's oldest national park, known for its magnificent landscapes and wildlife adventures.</p>
+                <a href="jim_corbett.html" class="btn-details">Learn More</a>
+            </div>
+            <div class="park-card">
+                <img src="bandhavgarh.jpg" alt="Bandhavgarh National Park">
+                <h3>Bandhavgarh National Park</h3>
+                <p>Experience the highest density of tigers in India amidst scenic forested hills.</p>
+                <a href="bandhavgarh.html" class="btn-details">Learn More</a>
+            </div>
+        </div>
+    </section>
+    <section class="booking-section" id="booking">
+        <div class="booking-container">
+            <h2>Book Your Safari Adventure</h2>
+            <p>Plan your next adventure in the wild by booking a safari through our easy-to-use form.</p>
+            <form class="booking-form" action="http://localhost:5000/api/bookings" method="POST" onsubmit="handleSubmit(event)">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+              
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+              
+                <label for="park">Choose Park/Reserve</label>
+                <select id="park" name="park">
+                  <option value="ranthambore">Ranthambore National Park</option>
+                  <option value="jim-corbett">Jim Corbett National Park</option>
+                  <option value="bandhavgarh">Bandhavgarh National Park</option>
+                </select>
+              
+                <label for="date">Date of Visit</label>
+                <input type="date" id="date" name="date" required>
+              
+                <label for="group-size">Group Size</label>
+                <input type="number" id="group-size" name="group-size" min="1" max="10" required>
+              
+                <button type="submit" class="btn-submit">Book Now</button>
+              </form>
+              
+        </div>
+    </section>
+    <section class="testimonials" id="testimonials">
+        <div class="testimonials-container">
+            <h2>What Our Visitors Say</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"An absolutely incredible experience! Seeing tigers in their natural habitat was a dream come true. The guides were very knowledgeable and made the safari truly unforgettable!"</p>
+                    <h4>— Rahul S.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Wild Trails India provided us with an amazing journey through Jim Corbett National Park. The team was professional, and the wildlife sightings were just beyond our expectations!"</p>
+                    <h4>— Priya K.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <p>"I was blown away by the beauty of Bandhavgarh National Park. The safari was well organized, and we managed to spot multiple tigers! Highly recommend Wild Trails India!"</p>
+                    <h4>— Amit R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="conservation-efforts" id="conservation">
+        <div class="conservation-container">
+            <h2>Our Conservation Efforts</h2>
+            <p>Wild Trails India is committed to preserving the natural beauty and biodiversity of India's national parks and tiger reserves. We work closely with local communities, wildlife experts, and conservation groups to ensure the protection of endangered species and their habitats.</p>
+            <div class="conservation-grid">
+                <div class="conservation-card">
+                    <img src="tiger1.jpg" alt="Tiger Conservation">
+                    <h3>Tiger Conservation</h3>
+                    <p>We are dedicated to protecting tiger populations by supporting anti-poaching initiatives and habitat restoration programs.</p>
+                </div>
+                <div class="conservation-card">
+                    <img src="elephant1.png" alt="Elephant Conservation">
+                    <h3>Elephant Corridors</h3>
+                    <p>Our efforts include establishing and maintaining elephant corridors to ensure safe migration routes for these gentle giants.</p>
+                </div>
+                <div class="conservation-card">
+                    <img src="elephant3.jpg" alt="Community Involvement">
+                    <h3>Community Involvement</h3>
+                    <p>We empower local communities by promoting eco-tourism and involving them in conservation activities, fostering a culture of coexistence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog-section" id="blog">
+        <div class="blog-container">
+            <h2>Explore Our Blog</h2>
+            <p>Get insights, tips, and stories from the wild. Dive deep into the mysteries of nature, wildlife, and conservation through our carefully curated articles.</p>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <img src="article1.jpg" alt="Tiger Safari Experience">
+                    <h3>Top Tips for an Unforgettable Tiger Safari Experience</h3>
+                    <p>Planning a tiger safari? Discover what to expect, how to prepare, and the best tips for an unforgettable experience in the heart of India's forests.</p>
+                    <a href="blog1.html" class="btn-read-more">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="article2.jpg" alt="Importance of Conservation">
+                    <h3>The Importance of Conservation in Modern Times</h3>
+                    <p>Understand why conservation efforts are more crucial now than ever. Learn how you can contribute to preserving India’s wildlife for future generations.</p>
+                    <a href="blog2.html" class="btn-read-more">Read More</a>
+                </div>
+                <div class="blog-card">
+                    <img src="article3.jpg" alt="Wildlife Photography Tips">
+                    <h3>Wildlife Photography Tips for Beginners</h3>
+                    <p>Love wildlife photography? Check out these tips to get the best shots on your next safari, whether you're a budding photographer or just starting out.</p>
+                    <a href="blog3.html" class="btn-read-more">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="gallery-section" id="gallery"></section>
+        <div class="gallery-container">
+            <h2>Wildlife Gallery</h2>
+            <p>Discover the breathtaking beauty of wildlife and natural habitats captured in our gallery. Experience the wonder of India’s majestic landscapes and the creatures that call it home.</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="tiger2.jpg" alt="Bengal Tiger">
+                </div>
+                <div class="gallery-item">
+                    <img src="peacock1.jpg" alt="Peacock in National Park">
+                </div>
+                <div class="gallery-item">
+                    <img src="elephant2.jpg" alt="Elephant Herd">
+                </div>
+                <div class="gallery-item">
+                    <img src="leopard1.jpg" alt="Leopard in Jungle">
+                </div>
+                <div class="gallery-item">
+                    <img src="deer1.jpeg" alt="Indian Deer">
+                </div>
+                <div class="gallery-item">
+                    <img src="gypsy1.jpeg" alt="Safari Jeep Tour">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h2>Get In Touch</h2>
+            <p>Have questions or want to know more about Wild Trails India? Reach out to us, and our team will be happy to assist you.</p>
+            <div class="contact-form-container">
+                <form action="#" method="post" class="contact-form" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p><strong>Email:</strong> info@wildtrailsindia.com</p>
+                    <p><strong>Phone:</strong> +91 12345 67890</p>
+                    <p><strong>Address:</strong> 123 Safari Avenue, Bangalore, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer"></footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>About Wild Trails India</h3>
+                <p>Wild Trails India brings you closer to nature by providing authentic information and booking services for safaris in India's renowned national parks and tiger reserves.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#parks">Parks & Reserves</a></li>
+                    <li><a href="#booking">Book a Safari</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><img src="facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="instagram.jpeg" alt="Instagram"></a>
+                    <a href="#"><img src="twitter.png" alt="Twitter"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Wild Trails India | All Rights Reserved | Privacy Policy | Terms of Use</p>
+        </div>
+    </footer>
+</body>
+</html>
